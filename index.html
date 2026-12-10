@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maditsi Tshidisho Portfolio</title>
+<meta name="claude:search" content="A personal portfolio website for a junior software developer working in data analysis and data science. Big two-line name with an outlined surname beside a portrait on a lanyard badge, then about, a project carousel of browser screenshots, an experience timeline, a skills toolbox with a code card, achievements and a contact section. Cream white and black with an orange accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/devicon@2.16.0/devicon.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="prog" id="prog"></div>
+<nav class="nav" aria-label="Main">
+  <div class="bar">
+    <a class="brand" href="#top">MADITSI TSHIDISHO</a>
+    <button class="menu" id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+    <div class="links" id="links"><a href="#about">About me</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hgrid">
+    <div>
+      <p class="hi">Hi, I'm</p>
+      <h1 class="name">Maditsi<span class="out">Tshidisho<span class="dot">.</span></span></h1>
+      <p class="welcome">Welcome to my portfolio</p>
+    </div>
+    <div class="badge" aria-hidden="false">
+      <div class="lanyard" aria-hidden="true"><i></i><i></i></div>
+      <div class="clip" aria-hidden="true"></div>
+      <div class="disc"><div><img src="src/assets/images/badge.jpg" alt="Portrait of Maditsi Tshidisho"></div></div>
+    </div>
+  </div>
+  <div class="hfoot"><div class="wrap">
+    <div class="role"><b>Junior Software Developer · Data</b><span>SOUTH AFRICA</span></div>
+    <a class="scroll" href="#about">SCROLL <i>↓</i></a>
+  </div></div>
+</header>
+
+<section class="band about" id="about">
+  <div class="wrap agrid">
+    <div class="pcard"><div><img src="src/assets/images/about.jpg" alt="Maditsi Tshidisho standing in a university corridor"></div><i>★</i></div>
+    <div>
+      <div class="eyebrow">About me</div>
+      <h2>Junior Software Developer</h2>
+      <p>I'm a software developer and Computer Science student at TUT, where I earned 8 distinctions and where Python, Java and SQL have become my main tools. I enjoy building complete systems, from clean interfaces to the APIs and databases behind them, and I'm especially drawn to data: cleaning it, analysing it and turning it into insight people can act on.</p>
+      <div class="btns"><a class="btn dark" href="#projects">↓ See what I've built</a><a class="btn" href="#contact">GitHub · coming soon</a></div>
+      <div class="facts"><span>Pretoria, South Africa</span><span>Computer Science, TUT</span><span>Data Science &amp; Data Analysis certified</span><span>Agile team player</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band projects" id="projects">
+  <div class="wrap phead">
+    <div class="eyebrow">Work gallery</div>
+    <h2>A look at the systems</h2>
+    <p class="sub">Swipe or use the arrows to look through the systems I've worked on, from campus platforms at TUT to an AI photo tool.</p>
+  </div>
+  <div class="rail" id="rail" tabindex="0" aria-label="Projects">
+    <article class="slide">
+      <div class="frame"><div class="ftop"><em>UniSync, Tshwane University of Technology</em><i>♥</i></div><img src="src/assets/images/unisync.jpg" alt="UniSync landing page: Welcome to UniSync"></div>
+      <span class="count">01 / 03</span>
+      <h3>UniSync</h3>
+      <p>Attendance and timetabling, unified for the Faculty of ICT. Students and lecturers confirm attendance by tapping their TUT cards at NFC lab terminals, follow their classes and manage absences online, while faculty administrators see attendance across every module in real time. Built with role-based access, two-step sign-in and POPIA-aligned handling of personal information.</p>
+      <div class="tags"><span>NFC attendance</span><span>Real-time</span><span>Role-based access</span><span>Two-step sign-in</span><span>POPIA</span></div>
+      <a class="plink" href="https://unisync-web.onrender.com/" target="_blank" rel="noopener">View live project ↗</a>
+    </article>
+    <article class="slide">
+      <div class="frame"><div class="ftop"><em>TUT Smart Campus</em><i>♥</i></div><img src="src/assets/images/smartcampus.jpg" alt="TUT Smart Campus landing page: One campus. Every system. One sign-in."></div>
+      <span class="count">02 / 03</span>
+      <h3>TUT Smart Campus</h3>
+      <p>One campus. Every system. One sign-in. TUT runs on several separate systems, and Smart Campus puts four of them behind a single secure login, so students and staff stop juggling links and passwords and go straight to what they need.</p>
+      <div class="tags"><span>Single sign-on</span><span>Four systems</span><span>Unified portal</span></div>
+    </article>
+    <article class="slide">
+      <div class="frame"><div class="ftop"><em>ICANON, AI Best Shot Selector</em><i>♥</i></div><img src="src/assets/images/icanon.jpg" alt="ICANON landing page: Find your best shots in seconds"></div>
+      <span class="count">03 / 03</span>
+      <h3>ICANON – AI Best Shot Selector</h3>
+      <p>Find your best shots in seconds. Users upload their photos and ICANON's AI analyses sharpness, exposure and composition, then ranks the results instantly, so photographers spend less time sorting and more time creating.</p>
+      <div class="tags"><span>AI</span><span>Image analysis</span><span>Photo ranking</span><span>Web app</span></div>
+      <a class="plink" href="https://icano-frontend.onrender.com/" target="_blank" rel="noopener">View live project ↗</a>
+    </article>
+  </div>
+  <div class="ctrl"><button id="prev" aria-label="Previous project">←</button><div class="dots" id="dots"><i class="on"></i><i></i><i></i></div><button id="next" aria-label="Next project">→</button></div>
+</section>
+
+<section class="band" id="experience">
+  <div class="wrap">
+    <div class="eyebrow">Experience</div>
+    <h2>Where I've worked</h2>
+    <p class="sub">The experience behind the projects.</p>
+    <div class="tl">
+      <div class="row"><time>July 2026 —<br>December 2026</time><div class="node"><i>&lt;/&gt;</i></div><div class="box"><h3>Junior Software Developer</h3><div class="org">ICEP, Informatics Community Engagement Programme</div><p>Developed user-facing features with Python, JavaScript and SQL, fixed defects by reproducing and correcting errors, and worked in an Agile team using Git for version control.</p></div></div>
+      <div class="row"><time>April 2025 —<br>April 2026</time><div class="node"><i>?</i></div><div class="box"><h3>Student Programming Assistant</h3><div class="org">Tshwane University of Technology</div><p>Helped classmates debug and understand Python, Java, JavaScript and SQL, ran peer learning sessions with live code demos, and explained data structures, algorithms and OOP.</p></div></div>
+      <div class="row"><time>Education</time><div class="node"><i>✎</i></div><div class="box"><h3>National Diploma: Computer Science</h3><div class="org">Tshwane University of Technology (TUT) · Expected Dec 2026</div><p>8 distinctions and 6 months of Work Integrated Learning. Coursework in data structures and algorithms, OOP, database management, web development and software engineering.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band skills" id="skills">
+  <div class="wrap sgrid">
+    <div>
+      <div class="eyebrow">Skills</div>
+      <h2>What I work with</h2>
+      <p class="sub">My toolbox, grouped by where I use it.</p>
+      <div class="code"><div class="top"><i></i><i></i><i></i>&nbsp;maditsi.py</div>
+<pre><span class="k">me</span> = Developer(
+    name      = <span class="s">"Maditsi Tshidisho"</span>,
+    role      = <span class="s">"Junior Software Developer"</span>,
+    focus     = [<span class="s">"Software"</span>, <span class="s">"Data Analysis"</span>, <span class="s">"Data Science"</span>],
+    languages = [<span class="s">"Python"</span>, <span class="s">"Java"</span>, <span class="s">"SQL"</span>],
+    studies   = <span class="s">"Computer Science, TUT"</span>,
+    learning  = <span class="k">True</span>,
+)</pre></div>
+    </div>
+    <div class="groups">
+      <div class="grp"><h3><i>&lt;/&gt;</i>Languages</h3><div class="chips"><span><i class="devicon-python-plain colored"></i>Python</span><span><i class="devicon-java-plain colored"></i>Java</span><span><i class="devicon-javascript-plain colored"></i>JavaScript</span><span><i class="devicon-typescript-plain colored"></i>TypeScript</span><span><i class="devicon-csharp-plain colored"></i>C#</span><span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#ff5a36" stroke-width="2"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>SQL</span><span><i class="devicon-oracle-original colored"></i>PL/SQL</span></div></div>
+      <div class="grp"><h3><i>DB</i>Backend</h3><div class="chips"><span><i class="devicon-dot-net-plain colored"></i>ASP.NET</span><span><i class="devicon-openapi-plain colored"></i>REST APIs</span><span><i class="devicon-nodejs-plain colored"></i>Node.js</span><span><i class="devicon-flask-original"></i>Flask</span><span><i class="devicon-fastapi-plain colored"></i>FastAPI</span><span><i class="devicon-django-plain"></i>Django</span><span><i class="devicon-postgresql-plain colored"></i>PostgreSQL</span><span><i class="devicon-mysql-original colored"></i>MySQL</span><span><i class="devicon-oracle-original colored"></i>Oracle</span></div></div>
+      <div class="grp"><h3><i>UI</i>Frontend</h3><div class="chips"><span><i class="devicon-react-original colored"></i>React</span><span><i class="devicon-vitejs-plain colored"></i>Vite</span><span><i class="devicon-axios-plain colored"></i>Axios</span><span><i class="devicon-html5-plain colored"></i>HTML</span><span><i class="devicon-css3-plain colored"></i>CSS</span></div></div>
+      <div class="grp"><h3><i>%</i>Data</h3><div class="chips"><span><i class="devicon-python-plain colored"></i>Python</span><span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#ff5a36" stroke-width="2"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>SQL querying</span><span><b class="xl">X</b>Excel</span><span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#ff5a36" stroke-width="2"><path d="M3 5h18l-7 8v6l-4 2v-8z"/></svg>Data cleaning</span><span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#ff5a36" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Data visualisation</span><span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#ff5a36" stroke-width="2"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>Database design</span></div></div>
+      <div class="grp"><h3><i>⚙</i>Tools</h3><div class="chips"><span><i class="devicon-git-plain colored"></i>Git</span><span><i class="devicon-github-original"></i>GitHub</span><span><i class="devicon-docker-plain colored"></i>Docker</span><span><i class="devicon-kubernetes-plain colored"></i>Kubernetes</span><span><i class="devicon-amazonwebservices-plain-wordmark colored"></i>AWS</span><span><i class="devicon-oracle-original colored"></i>Oracle Cloud</span><span><b class="rd">R</b>Render</span><span><i class="devicon-vercel-original"></i>Vercel</span><span><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#ff5a36" stroke-width="2"><path d="M21 12a9 9 0 1 1-3-6.7M21 4v5h-5"/></svg>Agile / Scrum</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band awards" id="awards">
+  <div class="wrap">
+    <div class="eyebrow">Achievements</div>
+    <h2>Leadership &amp; recognition</h2>
+    <div class="cards">
+      <div class="aw"><img class="ph" src="src/assets/images/hackathon.jpg" alt="Maditsi with the hackathon team at the Tshwane Varsity Hackathon"><small>DevOps Coach &amp; Participant</small><h3>Tshwane Varsity Hackathon (8th Annual)</h3><p>Supported application integration, debugging and troubleshooting, helping the team build and present a working public-safety application.</p></div>
+      <div class="aw"><img class="ph" src="src/assets/images/event.jpg" alt="Maditsi at the TUT IFOW Dialogue on AI and Small Business"><small>Participant</small><h3>TUT IFOW 5th Annual Dialogue on AI and Small Business</h3><p>Took part in discussions and networking with business owners and industry leaders on AI and how it is used in business.</p></div>
+    </div>
+    <div class="certs"><span><b>DS</b>Data Science · Udemy</span><span><b>DA</b>Data Analysis · Udemy</span></div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div class="eyebrow">Say hi</div>
+    <h2>Let's build something together</h2>
+    <p class="sub">Have a role, a project or a question? I'd love to hear from you. I'm open to junior software developer, data analyst and graduate opportunities.</p>
+    <div class="btns"><button class="btn dark" id="copy" data-v="tshidishomaditsi@gmail.com">✉ Copy my email</button><a class="btn" href="#projects">Back to projects</a></div>
+    <div class="lines"><span>tshidishomaditsi@gmail.com</span><span>066 022 3787</span><span>Centurion, Gauteng</span><span>GitHub: coming soon</span></div>
+  </div>
+</section>
+<footer><div class="wrap"><span>© 2026 Maditsi Tshidisho</span><nav><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></div></footer>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
