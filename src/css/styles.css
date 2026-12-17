@@ -138,6 +138,7 @@ img{max-width:100%;display:block}
 .contact .sub{margin:16px auto 0}
 .contact .btns{justify-content:center}
 .lines{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;margin-top:26px;font-size:15px;color:#3a3732}
+.lines a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 footer{background:var(--accs);border-top:1px solid #f2c9bb;padding:24px 0;font-size:14px;color:#3a3732}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
 footer nav{display:flex;flex-wrap:wrap;gap:20px}
